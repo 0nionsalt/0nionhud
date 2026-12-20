@@ -2847,7 +2847,7 @@
 			"Enabled"								"1"
 			"AllCaps"								"1"
 			"LabelText"								"Reset Stats"
-			"Font"									"HudFontSmall"
+			"Font"									"HudFontSmallest"
 			"TextAlignment"							"center"
 			"Command"								"resetstatsbutton"
 			"Sound_Depressed"						"UI/buttonclick.wav"

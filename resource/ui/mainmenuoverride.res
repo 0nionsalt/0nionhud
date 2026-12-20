@@ -9,7 +9,7 @@
 	"MainMenuOverride"
 	{
 		"FieldName"									"MainMenuOverride"
-		"Visible"									"1"
+		"Visible"									"0"
 		"Enabled"									"1"
 		"XPos"										"0"
 		"YPos"										"0"
