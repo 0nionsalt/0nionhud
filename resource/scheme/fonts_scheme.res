@@ -289,6 +289,15 @@
 				"antialias"									"1"
 			}
 		}
+		"m0refont64"
+		{
+			"1"
+			{
+				"name"										"tf2_build"
+				"Tall"										"64"
+				"antialias"									"1"
+			}
+		}
 		"Uber_Spec_7"											//SpectatorGUI Health
 		{
 			"1"

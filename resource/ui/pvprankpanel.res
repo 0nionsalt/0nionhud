@@ -194,12 +194,12 @@
 		{
 			"ControlName"							"CExLabel"
 			"FieldName"								"NameLabel"
-			"XPos"									"9999"		//0
-			"YPos"									"0"
+			"XPos"									"0"		//0
+			"YPos"									"17"
 			"Wide"									"f0"
 			"ZPos"									"100"
 			"Tall"									"17"
-			"Visible"								"0"
+			"Visible"								"1"
 			"Enabled"								"1"
 			"Font"									"HudFontSmallishBold"
 			"FGColor"								"White"
@@ -246,7 +246,7 @@
 		{
 			"ControlName"							"CAutoFittingLabel"
 			"FieldName"								"Desc2MainMenu"
-			"XPos"									"0"
+			"XPos"									"9999"
 			"YPos"									"17"
 			"Wide"									"f0"
 			"ZPos"									"100"

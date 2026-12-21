@@ -74,7 +74,7 @@
 	}
 	"Quickplay"
 	{
-		"label"										"n"
+		"label"										""
 		"Command"									"engine replay_reloadbrowser"
 	}
 

@@ -2,14 +2,14 @@
 {
 	"ChargeLabelBig"
 	{
-		"Font"										"m0refont58"
+		"Font"										"m0refont64"
 	}
 	"ChargeLabelBigShadow"
 	{
-		"Font"										"m0refont58"
+		"Font"										"m0refont64"
 	}
 	"ChargeLabelBigShadowExtra"
 	{
-		"Font"										"m0refont58"
+		"Font"										"m0refont64"
 	}
 }
