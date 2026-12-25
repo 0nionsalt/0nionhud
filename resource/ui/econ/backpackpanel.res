@@ -350,7 +350,7 @@
 		"Enabled"									"1"
 		"SmallCheckImage"							"1"
 		"LabelText"									"Show Stock Items"
-		"Font"										"HudFontSmallestBold"
+		"Font"										"m0refont9"
 		"TextAlignment"								"east"
 
 		"Pin_To_Sibling"							"ShowBaseItemsCheckboxBG"

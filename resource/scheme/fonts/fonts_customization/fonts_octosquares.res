@@ -230,6 +230,14 @@
 				"Tall"										"48"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"tt_octosquares_trl_bld"
+				"Tall"										"56"
+			}
+		}
 		"Default"
 		{
 			"1"

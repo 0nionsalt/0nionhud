@@ -242,6 +242,14 @@
 				"Tall"										"72"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"catamaran_semibold"
+				"Tall"										"84"
+			}
+		}
 		"Default"
 		{
 			"1"

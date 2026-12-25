@@ -373,7 +373,7 @@
 		"LabelText"									"#Store_NextWeapon"
 		"Font"										"HudFontSmallest"
 		"TextAlignment"								"center"
-		"TextInsetX"								"50"
+		"TextInsetX"								"0"
 		"Command"									"next_weapon"
 		"Sound_Depressed"							"UI/buttonclick.wav"
 
@@ -394,7 +394,7 @@
 		"LabelText"									"#Store_Zoom"
 		"Font"										"HudFontSmallest"
 		"TextAlignment"								"center"
-		"TextInsetX"								"50"
+		"TextInsetX"								"0"
 		"Command"									"zoom_toggle"
 		"Sound_Depressed"							"UI/buttonclick.wav"
 
@@ -415,7 +415,7 @@
 		"LabelText"									"#Store_Team"
 		"Font"										"HudFontSmallest"
 		"TextAlignment"								"center"
-		"TextInsetX"								"50"
+		"TextInsetX"								"0"
 		"Command"									"team_toggle"
 		"Sound_Depressed"							"UI/buttonclick.wav"
 

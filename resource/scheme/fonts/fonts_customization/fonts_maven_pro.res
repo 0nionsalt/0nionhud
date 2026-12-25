@@ -220,6 +220,14 @@
 				"Tall"										"50"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"mavenpro_black"
+				"Tall"										"59"
+			}
+		}
 		"Default"
 		{
 			"1"

@@ -351,7 +351,7 @@
 			"ProportionalToParent"					"1"
 			"Use_Proportional_Insets"				"1"
 			"TextInsetX"							"0"
-			"Font"									"VerdanaMenu"
+			"Font"									"HudFontSmallBold"
 			"AllCaps"								"1"
 			"TextAlignment"							"west"
 			"Sound_Depressed"						"UI/buttonclick.wav"
@@ -1021,16 +1021,12 @@
 	{
 		"ControlName"								"EditablePanel"
 		"FieldName"									"Notifications_ShowButtonPanel"
-		"XPos"								"r0"
+		"XPos"								"r227"
 		"YPos"								"75"
 		"ZPos"										"15"
-		"Wide"								"300"
+		"Wide"								"105"
 		"Tall"										"17"
 		"Visible"									"1"
-
-
-
-
 
 		"Notifications_CountLabel"
 		{
@@ -1045,7 +1041,7 @@
 			"Enabled"								"1"
 			"ProportionalToParent"					"1"
 			"MouseInputEnabled"						"0"
-			"Font"								"HudFontSmallBold"
+			"Font"								"HudFontSmallestBold"
 			"LabelText"								"%noticount%"
 			"TextAlignment"							"east"
 			"FGColor"								"255 200 0 255"
@@ -1064,7 +1060,7 @@
 			"ProportionalToParent"					"1"
 			"Use_Proportional_Insets"				"1"
 			"TextInsetX"							"0"
-			"Font"								"HudFontSmallBold"
+			"Font"								"m0refont9"
 			"LabelText"								"Notification"
 			"AllCaps"								"1"
 			"TextAlignment"							"west"
@@ -1260,10 +1256,10 @@
 	{
 		"ControlName"								"EditablePanel"
 		"FieldName"									"Notifications_Panel"
-		"XPos"								"r400"
-		"YPos"								"100"
+		"XPos"								"0"
+		"YPos"								"0"
 		"ZPos"										"17"
-		"Wide"								"300"
+		"Wide"								"217"
 		"Tall"										"80"
 		"Visible"									"0"
 		"PaintBackgroundType"						"0"
@@ -1312,7 +1308,7 @@
 			"FieldName"								"Notifications_TitleLabel"
 			"XPos"								"0"
 			"YPos"								"0"
-			"Wide"									"250"
+			"Wide"									"f20"
 			"Tall"									"20"
 			"Visible"								"1"
 			"Enabled"								"1"
@@ -1334,8 +1330,9 @@
 			"FieldName"								"Notifications_Scroller"
 			"XPos"								"0"
 			"YPos"								"21"
-			"Wide"									"217"
-			"Tall"									"43"
+			"Wide"									"f0"
+			"Tall"									"f21"
+			"ProportionalToParent"					"1"
 			"PaintBackgroundType"					"0"
 			"FGColor_Override"						"White"
 			"paintBackground"						"0"
@@ -1347,8 +1344,9 @@
 				"FieldName"							"Notifications_Control"
 				"XPos"								"0"
 				"YPos"								"0"
-				"Wide"								"217"
-				"Tall"								"43"
+				"Wide"								"f0"
+				"Tall"								"f0"
+				"ProportionalToParent"				"1"
 				"Visible"							"1"
 			}
 		}

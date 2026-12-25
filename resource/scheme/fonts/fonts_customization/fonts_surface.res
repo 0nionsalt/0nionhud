@@ -212,6 +212,13 @@
 				"name"										"surface_medium"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"surface_medium"
+			}
+		}
 		"Default"
 		{
 			"1"

@@ -2,6 +2,26 @@
 {
 	"Fonts"
 	{
+		// Narrow captions for fixed-width buttons
+		"ButtonCondensed8"
+		{
+			"1"
+			{
+				"name"										"alternate_gothic_ef"
+				"Tall"										"8"
+				"antialias"									"1"
+			}
+		}
+		"ButtonCondensed9"
+		{
+			"1"
+			{
+				"name"										"alternate_gothic_ef"
+				"Tall"										"9"
+				"antialias"									"1"
+			}
+		}
+
 		//=================================================================================================
 		// M0REHUD FONTS
 		//=================================================================================================
@@ -295,6 +315,15 @@
 			{
 				"name"										"tf2_build"
 				"Tall"										"64"
+				"antialias"									"1"
+			}
+		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"tf2_build"
+				"Tall"										"68"
 				"antialias"									"1"
 			}
 		}

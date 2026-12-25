@@ -224,6 +224,14 @@
 				"Tall"										"52"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"rubik_semibold"
+				"Tall"										"61"
+			}
+		}
 		"Default"
 		{
 			"1"

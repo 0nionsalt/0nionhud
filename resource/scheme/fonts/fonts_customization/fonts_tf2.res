@@ -212,6 +212,13 @@
 				"name"										"tf2_secondary"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"tf2_secondary"
+			}
+		}
 		"Default"
 		{
 			"1"

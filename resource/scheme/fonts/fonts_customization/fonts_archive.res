@@ -242,6 +242,14 @@
 				"Tall"										"50"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"Archive"
+				"Tall"										"59"
+			}
+		}
 		"Default"
 		{
 			"1"

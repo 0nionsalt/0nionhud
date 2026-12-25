@@ -75,7 +75,7 @@
 			"Visible"								"0"
 			"Enabled"								"1"
 			"LabelText"								"+"
-			"Font"									"HudFontSmallishBold"
+			"Font"									"HudFontSmallBold"
 			"TextAlignment"							"center"
 			"PaintBackground"						"0"
 			"Sound_Depressed"						"UI/buttonclick.wav"

@@ -242,6 +242,14 @@
 				"Tall"										"46"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"sansation_bold"
+				"Tall"										"54"
+			}
+		}
 		"Default"
 		{
 			"1"

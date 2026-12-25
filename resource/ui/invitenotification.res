@@ -142,7 +142,7 @@
 		"Tall"										"14"
 		"Visible"									"1"
 		"Enabled"									"1"
-		"Font"										"HudFontSmallestBold"
+		"Font"										"m0refont10"
 		"TextAlignment"								"center"
 		"Command"									"decline"
 		"ProportionalToParent"						"1"

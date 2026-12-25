@@ -242,6 +242,14 @@
 				"Tall"										"42"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"days"
+				"Tall"										"49"
+			}
+		}
 		"Default"
 		{
 			"1"

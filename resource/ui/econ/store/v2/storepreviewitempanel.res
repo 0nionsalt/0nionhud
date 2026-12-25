@@ -933,7 +933,7 @@
 		"LabelText"									"#Store_NextWeapon"
 		"Font"										"HudFontSmallest"
 		"TextAlignment"								"center"
-		"TextInsetX"								"50"
+		"TextInsetX"								"0"
 		"Command"									"next_weapon"
 		"Sound_Depressed"							"UI/buttonclick.wav"
 	}

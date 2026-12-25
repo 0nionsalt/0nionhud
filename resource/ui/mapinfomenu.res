@@ -79,7 +79,7 @@
 		"LabelText"									"CONTINUE (&E) "
 		"TextAlignment"								"center"
 		"Command"									"continue"
-		"Font"										"HudFontSmallishBold"
+		"Font"										"HudFontSmallestBold"
 
 		"PaintBackground"							"0"
 		"PaintBorder"								"0"
@@ -106,7 +106,7 @@
 		"LabelText"									"WATCH MOVIE"
 		"TextAlignment"								"center"
 		"Command"									"intro"
-		"Font"										"HudFontSmallishBold"
+		"Font"										"HudFontSmallestBold"
 
 		"PaintBackground"							"0"
 		"PaintBorder"								"0"

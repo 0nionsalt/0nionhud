@@ -225,6 +225,14 @@
 				"Tall"										"48"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"nexa_bold"
+				"Tall"										"56"
+			}
+		}
 		"Default"
 		{
 			"1"

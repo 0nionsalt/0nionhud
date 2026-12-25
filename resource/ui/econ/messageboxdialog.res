@@ -64,7 +64,7 @@
 		"LabelText"									"#ConfirmButtonText"
 		"Font"										"HudFontSmall"
 		"TextAlignment"								"center"
-		"TextInsetX"								"50"
+		"TextInsetX"								"0"
 		"Command"									"confirm"
 		"AllCaps"									"1"
 		"Sound_Depressed"							"UI/buttonclick.wav"

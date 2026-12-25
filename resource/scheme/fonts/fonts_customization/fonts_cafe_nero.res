@@ -242,6 +242,14 @@
 				"Tall"										"34"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"cafe_nero_m54"
+				"Tall"										"40"
+			}
+		}
 		"Default"
 		{
 			"1"

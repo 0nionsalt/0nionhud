@@ -303,7 +303,7 @@
 					"Tall"							"14"
 					"ProportionalToParent"			"1"
 					"LabelText"						"#ToolCustomizeTextureBrowseButton"
-					"Font"							"StorePromotionsTitle"
+					"Font"							"m0refont8"
 					"TextInsetX"					"10"
 					"AllCaps"						"1"
 					"Command"						"pick_image"

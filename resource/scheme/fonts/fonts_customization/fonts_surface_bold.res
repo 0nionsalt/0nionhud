@@ -212,6 +212,13 @@
 				"name"										"surface_bold"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"surface_bold"
+			}
+		}
 		"Default"
 		{
 			"1"

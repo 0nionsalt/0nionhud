@@ -79,7 +79,7 @@
 		"LabelText"									"CONTINUE (&E) "
 		"TextAlignment"								"center"
 		"Command"									"skip"
-		"Font"										"HudFontSmallishBold"
+		"Font"										"HudFontSmallestBold"
 
 		"PaintBackground"							"0"
 		"PaintBorder"								"0"
@@ -106,7 +106,7 @@
 		"LabelText"									"BACK (&Q) "
 		"TextAlignment"								"center"
 		"Command"									"back"
-		"Font"										"HudFontSmallishBold"
+		"Font"										"HudFontSmallestBold"
 
 		"PaintBackground"							"0"
 		"PaintBorder"								"0"

@@ -217,6 +217,14 @@
 				"Tall"										"54"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"cerbetica_bold"
+				"Tall"										"63"
+			}
+		}
 		"Default"
 		{
 			"1"

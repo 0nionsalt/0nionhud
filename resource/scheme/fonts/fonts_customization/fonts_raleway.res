@@ -220,6 +220,14 @@
 				"Tall"										"60"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"raleway_bold"
+				"Tall"										"70"
+			}
+		}
 		"Default"
 		{
 			"1"

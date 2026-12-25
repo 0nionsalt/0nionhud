@@ -95,7 +95,7 @@
 		"LabelText"									"CONTINUE (&E) "
 		"TextAlignment"								"center"
 		"Command"									"okay"
-		"Font"										"HudFontSmallishBold"
+		"Font"										"HudFontSmallestBold"
 
 		"PaintBackground"							"0"
 		"PaintBorder"								"0"

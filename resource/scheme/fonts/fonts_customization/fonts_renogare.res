@@ -220,6 +220,14 @@
 				"Tall"										"52"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"renogare_soft_regular"
+				"Tall"										"61"
+			}
+		}
 		"Default"
 		{
 			"1"

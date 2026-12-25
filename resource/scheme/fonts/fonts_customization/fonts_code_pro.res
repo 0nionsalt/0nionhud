@@ -225,6 +225,14 @@
 				"Tall"										"50"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"code_pro_lc"
+				"Tall"										"59"
+			}
+		}
 		"Default"
 		{
 			"1"

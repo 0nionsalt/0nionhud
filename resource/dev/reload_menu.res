@@ -18,7 +18,7 @@
 		"Enabled"									"1"
 		"ProportionalToParent"						"1"
 		"LabelText"									"RM"
-		"Font"										"HudFontSmallestBold"
+		"Font"										"HudFontSmallest"
 		"TextAlignment"								"center"
 		"Command"									"engine toggle mat_aaquality"
 	}

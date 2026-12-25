@@ -212,6 +212,13 @@
 				"name"										"product_sans"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"product_sans"
+			}
+		}
 		"Default"
 		{
 			"1"

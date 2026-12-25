@@ -225,6 +225,14 @@
 				"Tall"										"50"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"futura_std_heavy"
+				"Tall"										"59"
+			}
+		}
 		"Default"
 		{
 			"1"

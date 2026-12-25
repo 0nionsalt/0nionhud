@@ -660,7 +660,7 @@
 			"Wide"									"80"
 			"Tall"									"14"
 			"LabelText"								"#TF_ItemAd_ViewOnMarket"
-			"Font"									"HudFontSmallest"
+			"Font"									"m0refont8"
 			"TextAlignment"							"center"
 			"ProportionalToParent"					"1"
 			"AllCaps"								"1"

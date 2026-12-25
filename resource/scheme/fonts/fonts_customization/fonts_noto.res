@@ -212,6 +212,13 @@
 				"name"										"noto_sans_bold"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"noto_sans_bold"
+			}
+		}
 		"Default"
 		{
 			"1"

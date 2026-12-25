@@ -675,11 +675,10 @@
 		"Enabled"									"1"
 		"PaintBackgroundType"						"0"
 		"TextInsetX"								"10"
-		"Font"										"HudFontSmallBold"
+		"Font"										"HudFontSmallestBold"
 		"LabelText"									"%storecart%"
 		"TextAlignment"								"east"
 		"Command"									"viewcart"
-		"Font"										"HudFontSmallBold"
 		"Sound_Depressed"							"UI/buttonclick.wav"
 
 		"PaintBackground"							"1"

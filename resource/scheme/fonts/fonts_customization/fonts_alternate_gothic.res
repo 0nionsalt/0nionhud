@@ -212,6 +212,13 @@
 				"name"										"alternate_gothic_ef"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"alternate_gothic_ef"
+			}
+		}
 		"Default"
 		{
 			"1"

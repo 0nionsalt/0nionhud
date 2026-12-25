@@ -68,7 +68,7 @@
 		"ProportionalToParent"						"1"
 		"LabelText"									"#TF_UberchargeMinHUD"
 		"TextAlignment"								"center"
-		"Font"										"m0refont64"
+		"Font"										"m0refont68"
 		"FGColor"									"Ubercharge"
 
 		"Pin_To_Sibling"							"UberAnchor"
@@ -90,7 +90,7 @@
 		"ProportionalToParent"						"1"
 		"LabelText"									"#TF_UberchargeMinHUD"
 		"TextAlignment"								"center"
-		"Font"										"m0refont64"
+		"Font"										"m0refont68"
 		"FGColor"									"Main_Shadow"
 
 		"Pin_To_Sibling"							"ChargeLabelBig"
@@ -110,7 +110,7 @@
 		"ProportionalToParent"						"1"
 		"LabelText"									"#TF_UberchargeMinHUD"
 		"TextAlignment"								"center"
-		"Font"										"m0refont64"
+		"Font"										"m0refont68"
 		"FGColor"									"Extra_Uber_Shadow"
 		"Alpha"										"0"
 

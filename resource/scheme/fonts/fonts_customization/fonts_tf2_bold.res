@@ -242,6 +242,14 @@
 				"Tall"										"46"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"tf2_build"
+				"Tall"										"54"
+			}
+		}
 		"Default"
 		{
 			"1"

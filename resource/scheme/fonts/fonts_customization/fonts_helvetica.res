@@ -242,6 +242,14 @@
 				"Tall"										"42"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"helvetica_neue_lt"
+				"Tall"										"49"
+			}
+		}
 		"Default"
 		{
 			"1"

@@ -242,6 +242,14 @@
 				"Tall"										"42"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"handel_gothic_bt"
+				"Tall"										"49"
+			}
+		}
 		"Default"
 		{
 			"1"

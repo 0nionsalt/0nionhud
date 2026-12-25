@@ -212,6 +212,13 @@
 				"name"										"verlag_black"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"verlag_black"
+			}
+		}
 		"Default"
 		{
 			"1"

@@ -4847,7 +4847,7 @@
 						"MouseInputEnabled"				"0"
 						"ProportionalToParent"			"1"
 						"AllCaps"						"1"
-						"Font"							"HudFontSmallest"
+						"Font"							"m0refont8"
 						"LabelText"						"Show Crosshair"
 						"TextAlignment"					"west"
 						"FGColor"						"White"

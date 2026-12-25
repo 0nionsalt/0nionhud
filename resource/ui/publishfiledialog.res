@@ -520,7 +520,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Headgear"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -537,7 +537,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Weapon"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -554,7 +554,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Misc"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -571,7 +571,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_SoundDevice"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -588,7 +588,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Halloween"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -605,7 +605,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Smissmas"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -622,7 +622,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Taunt"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -639,7 +639,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_UnusualEffect"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -656,7 +656,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_WarPaint"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -673,7 +673,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Jungle"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -690,7 +690,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Summer"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -707,7 +707,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_CommunityFix"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -725,7 +725,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_CTF"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -742,7 +742,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_CP"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -759,7 +759,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Escort"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -776,7 +776,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_EscortRace"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -793,7 +793,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_RobotDestruction"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -810,7 +810,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Koth"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -827,7 +827,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_AttackDefense"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -844,7 +844,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_SD"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -861,7 +861,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_MVM"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -878,7 +878,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_PD"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed8"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -895,7 +895,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Arena"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -912,7 +912,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Powerup"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -929,7 +929,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Medieval"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -946,7 +946,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_PassTime"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -963,7 +963,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Specialty"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -980,7 +980,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Halloween"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -997,7 +997,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Smissmas"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -1014,7 +1014,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Night"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -1031,7 +1031,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Jungle"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}
@@ -1048,7 +1048,7 @@
 			"Enabled"								"1"
 			"smallcheckimage"						"1"
 			"LabelText"								"#TF_SteamWorkshop_Tag_Summer"
-			"Font"									"FontStorePrice"
+			"Font"									"ButtonCondensed9"
 			"TextAlignment"							"west"
 			"DisabledFGColor2_Override"				"Gray"
 		}

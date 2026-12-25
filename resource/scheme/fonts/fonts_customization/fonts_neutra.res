@@ -212,6 +212,13 @@
 				"name"										"neutra_text_bold"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"neutra_text_bold"
+			}
+		}
 		"Default"
 		{
 			"1"

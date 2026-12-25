@@ -242,6 +242,14 @@
 				"Tall"										"44"
 			}
 		}
+		"m0refont68"
+		{
+			"1"
+			{
+				"name"										"vcr_osd_mono"
+				"Tall"										"52"
+			}
+		}
 		"Default"
 		{
 			"1"

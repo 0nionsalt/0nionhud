@@ -442,7 +442,7 @@
 			"Wide"									"63"
 			"Tall"									"25"
 			"LabelText"								"#TF_Class_Name_Scout"
-			"Font"									"HudFontSmallest"
+			"Font"									"m0refont8"
 			"DefaultFGColor_Override"				"White"
 		}
 		"ClassHighlight2"
@@ -466,7 +466,7 @@
 			"Wide"									"63"
 			"Tall"									"25"
 			"LabelText"								"#TF_Class_Name_Sniper"
-			"Font"									"HudFontSmallest"
+			"Font"									"m0refont8"
 			"DefaultFGColor_Override"				"White"
 		}
 		"ClassHighlight3"
@@ -490,7 +490,7 @@
 			"Wide"									"63"
 			"Tall"									"25"
 			"LabelText"								"#TF_Class_Name_Soldier"
-			"Font"									"HudFontSmallest"
+			"Font"									"m0refont8"
 			"DefaultFGColor_Override"				"White"
 		}
 		"ClassHighlight4"
@@ -514,7 +514,7 @@
 			"Wide"									"63"
 			"Tall"									"25"
 			"LabelText"								"#TF_Class_Name_Demoman"
-			"Font"									"HudFontSmallest"
+			"Font"									"m0refont8"
 			"DefaultFGColor_Override"				"White"
 		}
 		"ClassHighlight5"
@@ -538,7 +538,7 @@
 			"Wide"									"63"
 			"Tall"									"25"
 			"LabelText"								"#TF_Class_Name_Medic"
-			"Font"									"HudFontSmallest"
+			"Font"									"m0refont8"
 			"DefaultFGColor_Override"				"White"
 		}
 		"ClassHighlight6"
@@ -562,7 +562,7 @@
 			"Wide"									"63"
 			"Tall"									"25"
 			"LabelText"								"#TF_Class_Name_HWGuy"
-			"Font"									"HudFontSmallest"
+			"Font"									"m0refont8"
 			"DefaultFGColor_Override"				"White"
 		}
 		"ClassHighlight7"
@@ -586,7 +586,7 @@
 			"Wide"									"63"
 			"Tall"									"25"
 			"LabelText"								"#TF_Class_Name_Pyro"
-			"Font"									"HudFontSmallest"
+			"Font"									"m0refont8"
 			"DefaultFGColor_Override"				"White"
 		}
 		"ClassHighlight8"
@@ -610,7 +610,7 @@
 			"Wide"									"63"
 			"Tall"									"25"
 			"LabelText"								"#TF_Class_Name_Spy"
-			"Font"									"HudFontSmallest"
+			"Font"									"m0refont8"
 			"DefaultFGColor_Override"				"White"
 		}
 		"ClassHighlight9"
@@ -634,7 +634,7 @@
 			"Wide"									"63"
 			"Tall"									"25"
 			"LabelText"								"#TF_Class_Name_Engineer"
-			"Font"									"HudFontSmallest"
+			"Font"									"m0refont8"
 			"DefaultFGColor_Override"				"White"
 		}
 	}
@@ -1182,7 +1182,7 @@
 			"TextAlignment"							"center"
 			"Command"								"SwapVMT"
 			"Default"								"1"
-			"Font"									"HudFontSmallestBold"
+			"Font"									"m0refont10"
 
 			"PaintBackground"						"1"
 		}
