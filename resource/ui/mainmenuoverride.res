@@ -1304,7 +1304,7 @@
 			"FieldName"								"Notifications_TitleLabel"
 			"XPos"								"0"
 			"YPos"								"0"
-			"Wide"									"f20"
+			"Wide"									"f0"
 			"Tall"									"20"
 			"Visible"								"1"
 			"Enabled"								"1"

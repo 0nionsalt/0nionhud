@@ -419,6 +419,30 @@
 		"Pin_Corner_To_Sibling"						"PIN_TOPLEFT"
 		"Pin_To_Sibling_Corner"						"PIN_TOPRIGHT"
 	}
+	// Keep the sort caption at the toolbar font size while leaving the dropdown arrow exposed.
+	"SortBackpackCaption"
+	{
+		"ControlName"								"Label"
+		"FieldName"									"SortBackpackCaption"
+		"XPos"										"0"
+		"YPos"										"0"
+		"ZPos"										"2"
+		"Wide"										"126"
+		"Tall"										"16"
+		"MouseInputEnabled"							"0"
+		"KeyboardInputEnabled"						"0"
+		"LabelText"									"#Backpack_SortBy_Header"
+		"Font"										"m0refont9"
+		"TextAlignment"								"west"
+		"TextInsetX"								"2"
+		"FGColor_Override"							"White"
+		"BGColor_Override"							"Background_Main"
+		"PaintBackground"							"1"
+		"PaintBackgroundType"						"0"
+		"Pin_To_Sibling"							"SortByComboBox"
+		"Pin_Corner_To_Sibling"						"PIN_TOPLEFT"
+		"Pin_To_Sibling_Corner"						"PIN_TOPLEFT"
+	}
 	"MouseOverItemPanel"
 	{
 		"ControlName"								"CItemModelPanel"
