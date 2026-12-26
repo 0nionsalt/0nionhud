@@ -2,10 +2,10 @@
 {
 	"HudItemEffectMeter"
 	{
-		"XPos"										"c-390"
-		"XPos_Minmode"								"c-195"
-		"YPos"									"c480"
-		"YPos_Minmode"								"c242"
+		"XPos"										"r44"
+		"XPos_Minmode"								"r44"
+		"YPos"										"r36"
+		"YPos_Minmode"								"r36"
 	}
 	"ItemEffectMeterLabel"
 	{

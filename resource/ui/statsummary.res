@@ -357,6 +357,7 @@
 			{
 				"ControlName"						"ComboBox"
 				"FieldName"							"ClassCombo"
+				"Font"								"m0refont8"
 				"XPos"								"cs-0.5"
 				"YPos"								"12"
 				"ZPos"								"2"

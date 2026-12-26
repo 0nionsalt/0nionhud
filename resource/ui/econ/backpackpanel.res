@@ -373,7 +373,7 @@
 		"maxchars"									"-1"
 		"NumericInputOnly"							"0"
 		"Unicode"									"0"
-		"Font"										"HudFontSmallestBold"
+		"Font"										"m0refont9"
 		"PaintBorder"								"0"
 
 		"FGColor_Override"							"White"
@@ -404,7 +404,7 @@
 		"maxchars"									"-1"
 		"NumericInputOnly"							"0"
 		"Unicode"									"0"
-		"Font"										"HudFontSmallestBold"
+		"Font"										"m0refont9"
 		"PaintBorder"								"0"
 
 		"FGColor_Override"							"White"

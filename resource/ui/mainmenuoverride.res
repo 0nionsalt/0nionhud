@@ -1024,7 +1024,7 @@
 		"XPos"								"r227"
 		"YPos"								"75"
 		"ZPos"										"15"
-		"Wide"								"105"
+		"Wide"								"115"
 		"Tall"										"17"
 		"Visible"									"1"
 
@@ -1032,7 +1032,7 @@
 		{
 			"ControlName"							"CExLabel"
 			"FieldName"								"Notifications_CountLabel"
-			"XPos"								"72"
+			"XPos"								"85"
 			"YPos"								"cs-0.5"
 			"ZPos"									"4"
 			"Wide"									"30"
@@ -1041,9 +1041,9 @@
 			"Enabled"								"1"
 			"ProportionalToParent"					"1"
 			"MouseInputEnabled"						"0"
-			"Font"								"HudFontSmallestBold"
+			"Font"								"m0refont12"
 			"LabelText"								"%noticount%"
-			"TextAlignment"							"east"
+			"TextAlignment"							"west"
 			"FGColor"								"255 200 0 255"
 		}
 		"Notifications_ShowButtonPanel_SB"
@@ -1060,7 +1060,7 @@
 			"ProportionalToParent"					"1"
 			"Use_Proportional_Insets"				"1"
 			"TextInsetX"							"0"
-			"Font"								"m0refont9"
+			"Font"								"m0refont12"
 			"LabelText"								"Notification"
 			"AllCaps"								"1"
 			"TextAlignment"							"west"
@@ -1256,8 +1256,8 @@
 	{
 		"ControlName"								"EditablePanel"
 		"FieldName"									"Notifications_Panel"
-		"XPos"								"0"
-		"YPos"								"0"
+		"XPos"								"r227"
+		"YPos"								"42"
 		"ZPos"										"17"
 		"Wide"								"217"
 		"Tall"										"80"
@@ -1265,10 +1265,6 @@
 		"PaintBackgroundType"						"0"
 		"PaintBackground"							"1"
 		"BGColor_Override"							"Background_Dark"
-
-		"Pin_To_Sibling"							"Notifications_ShowButtonPanel"
-		"Pin_Corner_To_Sibling"					"PIN_TOPLEFT"
-		"Pin_To_Sibling_Corner"					"PIN_BOTTOMLEFT"
 
 		"Notifications_CloseButton"
 		{
