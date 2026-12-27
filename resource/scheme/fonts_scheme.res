@@ -272,6 +272,16 @@
 				"antialias"									"1"
 			}
 		}
+		"UberTF2Shadow32"
+		{
+			"1"
+			{
+				"name"										"tf2_build"
+				"Tall"										"32"
+				"antialias"									"1"
+				"dropshadow"								"1"
+			}
+		}
 		"m0refont32Shadow"
 		{
 			"1"

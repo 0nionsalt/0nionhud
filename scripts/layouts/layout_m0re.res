@@ -174,11 +174,12 @@
 	}
 	"HudCloseCaption"
 	{
-		"XPos"										"c220"
+		"XPos"										"r200"
 		"XPos_Minmode"								"c-35"
-		"YPos"										"c80"
+		"YPos"										"219"
 		"YPos_Minmode"								"r105"
-		"Wide"										"500"
+		"Wide"										"190"
+		"Wide_Minmode"								"500"
 		"Tall"										"50"
 
 		"BgAlpha"									"0"

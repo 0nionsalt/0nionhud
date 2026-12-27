@@ -247,6 +247,23 @@
 			"Enabled"								"1"
 			"ProportionalToParent"					"1"
 		}
+		"TeleporterName"
+		{
+			"ControlName"							"CExLabel"
+			"FieldName"								"TeleporterName"
+			"Font"									"VerdanaSmallest"
+			"XPos"									"36"
+			"YPos"									"1"
+			"ZPos"									"6"
+			"Wide"									"39"
+			"Tall"									"8"
+			"Visible"								"1"
+			"Enabled"								"1"
+			"LabelText"								"exit"
+			"TextAlignment"							"west"
+			"FGColor"								"White"
+			"ProportionalToParent"					"1"
+		}
 		"RunningPanel"
 		{
 			"ControlName"							"EditablePanel"
@@ -264,7 +281,7 @@
 				"ControlName"						"ContinuousProgressBar"
 				"FieldName"							"Upgrade"
 				"XPos"								"36"
-				"YPos"								"cs-0.5"
+				"YPos"								"18"
 				"ZPos"								"2"
 				"Wide"								"35"
 				"Tall"								"6"

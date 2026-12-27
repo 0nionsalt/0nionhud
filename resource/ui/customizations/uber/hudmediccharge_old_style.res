@@ -15,7 +15,7 @@
 	"ChargeMeter"
 	{
 		"XPos"										"cs-0.5"
-		"YPos"										"r88"
+		"YPos"										"2"
 		"Wide"										"140"
 		"Tall"										"2"
 	}
