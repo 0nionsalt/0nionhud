@@ -142,8 +142,8 @@
 	{
 		"XPos"										"135"
 		"XPos_Minmode"								"135"
-		"YPos"										"rs1"
-		"YPos_Minmode"								"rs1"
+		"YPos"										"r25"
+		"YPos_Minmode"								"r25"
 		"ZPos"										"2"
 		"Wide"										"44"
 		"Tall"										"12"

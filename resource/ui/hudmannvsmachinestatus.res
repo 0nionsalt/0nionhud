@@ -45,7 +45,7 @@
 	{
 		"ControlName"								"CInWorldCurrencyStatus"
 		"FieldName"									"InWorldCurrencyPanel"
-		"XPos"										"181"
+		"XPos"										"135"
 		"YPos"										"rs1"
 		"Wide"										"44"
 		"Tall"										"12"
