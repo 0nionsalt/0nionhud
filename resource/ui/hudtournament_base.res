@@ -31,6 +31,10 @@
 		"if_mvm"
 		{
 			"team1_player_base_y"					"75"
+			// Leave two units between the 80-unit player panels.
+			"team1_player_delta_x"					"-82"
+			"team2_player_delta_x"					"82"
+			"teams_player_delta_x_comp"				"82"
 		}
 
 		"avatar_width"								"63"
@@ -62,6 +66,12 @@
 				"ProportionalToParent"				"1"
 				"PaintBackground"					"1"
 				"BGColor_Override"					"TransparentBlack"
+
+				"if_mvm"
+				{
+					"Wide"							"18"
+					"Tall"							"18"
+				}
 			}
 			"PlayerName"
 			{
@@ -78,6 +88,12 @@
 				"LabelText"							"%playername%"
 				"TextAlignment"						"west"
 				"FGColor"							"White"
+
+				"if_mvm"
+				{
+					"XPos"							"20"
+					"Wide"							"58"
+				}
 			}
 			"ClassImage"
 			{
@@ -93,6 +109,11 @@
 				"ProportionalToParent"				"1"
 				"Image"								"../hud/class_scoutred"
 				"ScaleImage"						"1"
+
+				"if_mvm"
+				{
+					"Wide"							"18"
+				}
 			}
 			"ReadyImage"
 			{
