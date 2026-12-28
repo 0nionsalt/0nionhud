@@ -28,8 +28,9 @@
 	{
 		"ControlName"								"CTFImagePanel"
 		"FieldName"									"DisguiseStatusBG"
-		"XPos"										"cs-0.5"
-		"YPos"										"r80"
+		"XPos"										"c-338"
+		"XPos_minmode"								"cs-0.5"
+		"YPos"										"r18"
 		"Ypos_minmode"								"r122"
 		"ZPos"										"-1"
 		"Wide"										"140"
