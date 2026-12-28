@@ -12,11 +12,4 @@
 	{
 		"Visible"									"0"
 	}
-	"ChargeMeter"
-	{
-		"XPos"										"cs-0.5"
-		"YPos"										"2"
-		"Wide"										"140"
-		"Tall"										"2"
-	}
 }

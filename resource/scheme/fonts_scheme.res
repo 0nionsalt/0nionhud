@@ -272,6 +272,16 @@
 				"antialias"									"1"
 			}
 		}
+		"UberTF2Shadow24"
+		{
+			"1"
+			{
+				"name"										"tf2_build"
+				"Tall"										"24"
+				"antialias"									"1"
+				"dropshadow"								"1"
+			}
+		}
 		"UberTF2Shadow32"
 		{
 			"1"
