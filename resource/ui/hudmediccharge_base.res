@@ -166,14 +166,15 @@
 
 		"Pin_To_Sibling"							"ChargeLabel"
 	}
+	// Centre under AmmoAnchor, 10 units below the 26-unit ammo text.
 	"ChargeMeter1"
 	{
 		"ControlName"								"ContinuousProgressBar"
 		"FieldName"									"ChargeMeter1"
-		"XPos"										"c-69"
-		"XPos_Minmode"								"c-51"
-		"YPos"										"r100"
-		"YPos_Minmode"								"c58"
+		"XPos"										"c108"
+		"XPos_Minmode"								"c46"
+		"YPos"										"c158"
+		"YPos_Minmode"								"c88"
 		"ZPos"										"2"
 		"Wide"										"34"
 		"Wide_Minmode"								"25"
@@ -236,35 +237,22 @@
 	//==================================================================================================================================================
 	// VACCINATOR RESIST ICON
 	//==================================================================================================================================================
-	"ResistIconAnchor"
-	{
-		"ControlName"								"Panel"
-		"FieldName"									"ResistIconAnchor"
-		"XPos"										"cs-0.5"
-		"YPos"										"c58"
-		"YPos_Minmode"								"c43"
-		"Wide"										"0"
-		"Tall"										"80"
-		"Visible"									"1"
-		"Enabled"									"1"
-		"ProportionalToParent"						"1"
-	}
 	"ResistIcon"
 	{
 		"ControlName"								"ImagePanel"
 		"FieldName"									"ResistIcon"
 		"XPos"										"0"
-		"YPos"										"0"
-		"Wide"										"12"
-		"Tall"										"12"
+		"YPos"										"4"
+		"Wide"										"20"
+		"Tall"										"20"
 		"Visible"									"1"
 		"Enabled"									"1"
 		"Image"										"../HUD/defense_buff_bullet_blue"
 		"ScaleImage"								"1"
 
-		"Pin_To_Sibling"							"ResistIconAnchor"
+		"Pin_To_Sibling"							"ChargeMeter2"
 		"Pin_Corner_To_Sibling"						"PIN_CENTER_TOP"
-		"Pin_To_Sibling_Corner"						"PIN_CENTER_TOP"
+		"Pin_To_Sibling_Corner"						"PIN_BOTTOMRIGHT"
 	}
 
 

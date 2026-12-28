@@ -52,8 +52,8 @@
 	"CHudAccountPanel"
 	{
 		"XPos"										"c-100"
-		"YPos"										"c50"
-		"YPos_Minmode"								"c53"
+		"YPos"										"c7"
+		"YPos_Minmode"								"c32"
 		"Wide"										"200"
 		"Tall"										"50"
 	}
@@ -112,7 +112,7 @@
 	}
 	"CSecondaryTargetID"
 	{
-		"YPos"										"c54"
+		"YPos"										"c40"
 		"YPos_Minmode"								"c73"
 		"Tall"										"55"
 		"Tall_Minmode"								"55"

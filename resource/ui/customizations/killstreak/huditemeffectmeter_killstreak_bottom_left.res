@@ -2,6 +2,8 @@
 {
 	"HudItemEffectMeter"
 	{
+		"XPos"										"0"
+		"YPos"										"rs1"
 		"Wide"										"50"
 	}
 }

@@ -684,7 +684,7 @@
 							"Visible"					"1"
 							"Enabled"					"1"
 							"Font"						""
-							"Command"					"engine m0_killstreak_clear"
+							"Command"					"engine m0_Killstreak_disabled"
 							"LabelText"					""
 							"Sound_Depressed"			"UI/buttonclick.wav"
 							"ProportionalToParent"		"1"
@@ -860,6 +860,25 @@
 							"border_default"			"NoBorder"
 							"border_armed"				"BorderSelectionGray"
 						}
+					}
+					"Killstreak_Bottom_Right"
+					{
+						"ControlName"					"CExButton"
+						"FieldName"						"Killstreak_Bottom_Right"
+						"XPos"							"0"
+						"YPos"							"84"
+						"Wide"							"220"
+						"Tall"							"14"
+						"Visible"						"1"
+						"Enabled"						"1"
+						"Font"							"FontStorePrice"
+						"LabelText"						"Bottom Right (Default)"
+						"TextAlignment"					"center"
+						"Command"						"engine m0_killstreak_clear"
+						"ActionSignalLevel"				"5"
+						"Sound_Depressed"				"UI/buttonclick.wav"
+						"border_default"				"NoBorder"
+						"border_armed"					"BorderSelectionGray"
 					}
 				}
 // KILLSTREAK NOTICE ----------------------------------------------------------------------------------------
