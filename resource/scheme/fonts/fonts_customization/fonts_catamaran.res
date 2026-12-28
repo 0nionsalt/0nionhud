@@ -282,7 +282,7 @@
 			"1"
 			{
 				"name"										"catamaran_semibold"
-				"Tall"										"16"
+				"Tall"										"10"
 			}
 		}
 		"CloseCaption_Italic"
@@ -290,7 +290,7 @@
 			"1"
 			{
 				"name"										"catamaran_semibold"
-				"Tall"										"16"
+				"Tall"										"10"
 			}
 		}
 		"CloseCaption_Bold"
@@ -298,7 +298,7 @@
 			"1"
 			{
 				"name"										"catamaran_semibold"
-				"Tall"										"16"
+				"Tall"										"10"
 			}
 		}
 		"CloseCaption_BoldItalic"
@@ -306,7 +306,7 @@
 			"1"
 			{
 				"name"										"catamaran_semibold"
-				"Tall"										"16"
+				"Tall"										"10"
 			}
 		}
 		"CloseCaption_Small"

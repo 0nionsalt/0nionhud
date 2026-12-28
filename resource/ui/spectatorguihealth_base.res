@@ -117,6 +117,7 @@
 	{
 		"ControlName"								"CExLabel"
 		"FieldName"									"PlayerStatusPlayerLevel"
+		"LabelText"									""
 		"XPos"										"0"
 		"YPos"										"0"
 		"Wide"										"20"

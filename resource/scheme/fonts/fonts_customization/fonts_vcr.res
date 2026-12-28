@@ -314,7 +314,7 @@
 			"1"
 			{
 				"name"										"vcr_osd_mono"
-				"Tall"										"8"
+				"Tall"										"10"
 			}
 		}
 	}

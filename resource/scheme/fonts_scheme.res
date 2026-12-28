@@ -1398,7 +1398,7 @@
 			"1"
 			{
 				"name"										"tf2_build"
-				"Tall"										"12"
+				"Tall"										"10"
 				"range"										"0x0000 0x017F"
 				"antialias"									"1"
 				"dropshadow"								"1"
@@ -1409,7 +1409,7 @@
 			"1"
 			{
 				"name"										"tf2_build"
-				"Tall"										"12"
+				"Tall"										"10"
 				"italic"									"1"
 				"range"										"0x0000 0x017F"
 				"antialias"									"1"
@@ -1432,7 +1432,7 @@
 			"1"
 			{
 				"name"										"tf2_build"
-				"Tall"										"12"
+				"Tall"										"10"
 				"italic"									"1"
 				"range"										"0x0000 0x017F"
 				"antialias"									"1"
@@ -1444,7 +1444,7 @@
 			"1"
 			{
 				"name"										"tf2_build"
-				"Tall"										"12"
+				"Tall"										"10"
 				"range"										"0x0000 0x017F"
 				"antialias"									"1"
 				"dropshadow"								"1"

@@ -282,7 +282,7 @@
 			"1"
 			{
 				"name"										"helvetica_neue_lt"
-				"Tall"										"9"
+				"Tall"										"10"
 			}
 		}
 		"CloseCaption_Italic"
@@ -290,7 +290,7 @@
 			"1"
 			{
 				"name"										"helvetica_neue_lt"
-				"Tall"										"9"
+				"Tall"										"10"
 			}
 		}
 		"CloseCaption_Bold"
@@ -298,7 +298,7 @@
 			"1"
 			{
 				"name"										"helvetica_neue_lt"
-				"Tall"										"9"
+				"Tall"										"10"
 			}
 		}
 		"CloseCaption_BoldItalic"
@@ -306,7 +306,7 @@
 			"1"
 			{
 				"name"										"helvetica_neue_lt"
-				"Tall"										"9"
+				"Tall"										"10"
 			}
 		}
 		"CloseCaption_Small"
@@ -314,7 +314,7 @@
 			"1"
 			{
 				"name"										"helvetica_neue_lt"
-				"Tall"										"9"
+				"Tall"										"10"
 			}
 		}
 	}
