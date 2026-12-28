@@ -112,7 +112,7 @@
 	}
 	"CSecondaryTargetID"
 	{
-		"YPos"										"c114"
+		"YPos"										"c54"
 		"YPos_Minmode"								"c73"
 		"Tall"										"55"
 		"Tall_Minmode"								"55"
@@ -122,7 +122,7 @@
 		"ControlName"								"Panel"
 		"FieldName"									"BuildingAnchor"
 		"XPos"										"-9"
-		"YPos"										"135"
+		"YPos"										"123"
 		"ZPos"										"0"
 		"Wide"										"1"
 		"Tall"										"1"
@@ -162,7 +162,7 @@
 		"CornerRadius"								"0"
 		"RightJustify"								"1"
 
-		"TextFont"									"m0refont11"
+		"TextFont"									"m0refont12"
 
 		"TeamBlue"									"HUDBlueTeamSolid"
 		"TeamRed"									"HUDRedTeamSolid"
@@ -174,8 +174,8 @@
 	}
 	"HudCloseCaption"
 	{
-		"XPos"										"c-95"
-		"XPos_Minmode"								"c-35"
+		"XPos"										"c-69"
+		"XPos_Minmode"								"c-69"
 		"YPos"										"r130"
 		"YPos_Minmode"								"r105"
 		"Wide"										"190"

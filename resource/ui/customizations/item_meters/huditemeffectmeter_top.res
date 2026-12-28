@@ -2,8 +2,8 @@
 {
 	"HudItemEffectMeter"
 	{
-		"YPos"										"c93"
-		"YPos_Minmode"							"c2"
+		"YPos"										"c81"
+		"YPos_Minmode"							"c-10"
 		"Wide"										"100"
 		"Wide_Minmode"								"70"
 		"Tall"										"5"

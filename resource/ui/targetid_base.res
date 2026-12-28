@@ -121,9 +121,9 @@
 	{
 		"ControlName"								"EditablePanel"
 		"FieldName"									"KillStreakAnchor"
-		"XPos"										"112"
+		"XPos"										"9999"
 		"XPos_Minmode"								"92"
-		"YPos"										"1"
+		"YPos"										"9999"
 		"YPos_Minmode"								"0"
 		"Wide"										"8"
 		"Tall"										"8"

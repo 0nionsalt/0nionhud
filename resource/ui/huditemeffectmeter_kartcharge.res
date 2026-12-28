@@ -6,7 +6,7 @@
 		"Visible"									"1"
 		"Enabled"									"1"
 		"XPos"										"cs-0.5"
-		"YPos"										"rs1-50"
+		"YPos"										"rs1-62"
 		"Wide"										"140"
 		"Tall"										"28"
 		"MeterFG"									"White"
