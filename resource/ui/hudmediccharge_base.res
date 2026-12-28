@@ -124,57 +124,28 @@
 	{
 		"ControlName"								"ContinuousProgressBar"
 		"FieldName"									"ChargeMeter"
-		"XPos"										"cs-0.5"
-		"YPos"										"c66"
-		"YPos_Minmode"								"2"
-		"ZPos"										"2"
-		"Wide"										"88"
-		"Wide_Minmode"								"100"
-		"Tall"										"6"
-		"Tall_Minmode"								"7"
+		// Keep the shared bar off-screen even if the game restores its visibility.
+		"XPos"										"9999"
+		"YPos"										"9999"
+		"Wide"										"0"
+		"Tall"										"0"
 		"Visible"									"0"
-		"Enabled"									"1"
-		"ProportionalToParent"						"1"
-		"FGColor_Override"							"White"
-
-		"Pin_To_Sibling_Minmode"					"ChargeLabel"
-		"Pin_Corner_To_Sibling_Minmode"				"PIN_CENTER_TOP"
-		"Pin_To_Sibling_Corner_Minmode"				"PIN_CENTER_BOTTOM"
+		"Enabled"									"0"
+		"Alpha"										"0"
 	}
 
 	//==================================================================================================================================================
 	// VACCINATOR CHARGES
 	//==================================================================================================================================================
-	"IndividualChargesLabel"
-	{
-		"ControlName"								"CExLabel"
-		"FieldName"									"IndividualChargesLabel"
-		"XPos"										"0"
-		"YPos"										"0"
-		"ZPos"										"3"
-		"Wide"										"100"
-		"Tall"										"20"
-		"Tall_Minmode"								"40"
-		"Visible"									"1"
-		"Enabled"									"1"
-		"ProportionalToParent"						"1"
-		"LabelText"									"#TF_IndividualUberchargesMinHUD"
-		"TextAlignment"								"center"
-		"FGColor"									"Ubercharge"
-		"Font"										"m0refont18Shadow"
-		"Font_Minmode"								"m0refont32Shadow"
-
-		"Pin_To_Sibling"							"ChargeLabel"
-	}
-	// Centre under AmmoAnchor, 10 units below the 26-unit ammo text.
+	// Align the segmented bar with the centre of AmmoAnchor.
 	"ChargeMeter1"
 	{
 		"ControlName"								"ContinuousProgressBar"
 		"FieldName"									"ChargeMeter1"
 		"XPos"										"c108"
 		"XPos_Minmode"								"c46"
-		"YPos"										"c158"
-		"YPos_Minmode"								"c88"
+		"YPos"										"c134"
+		"YPos_Minmode"								"c64"
 		"ZPos"										"2"
 		"Wide"										"34"
 		"Wide_Minmode"								"25"
@@ -253,6 +224,27 @@
 		"Pin_To_Sibling"							"ChargeMeter2"
 		"Pin_Corner_To_Sibling"						"PIN_CENTER_TOP"
 		"Pin_To_Sibling_Corner"						"PIN_BOTTOMRIGHT"
+	}
+	"IndividualChargesLabel"
+	{
+		"ControlName"								"CExLabel"
+		"FieldName"									"IndividualChargesLabel"
+		"XPos"										"4"
+		"YPos"										"0"
+		"ZPos"										"3"
+		"Wide"										"100"
+		"Tall"										"20"
+		"Visible"									"1"
+		"Enabled"									"1"
+		"ProportionalToParent"						"1"
+		"LabelText"									"#TF_IndividualUberchargesMinHUD"
+		"TextAlignment"								"west"
+		"FGColor"									"Ubercharge"
+		"Font"										"m0refont18Shadow"
+
+		"Pin_To_Sibling"							"ResistIcon"
+		"Pin_Corner_To_Sibling"						"PIN_TOPLEFT"
+		"Pin_To_Sibling_Corner"						"PIN_TOPRIGHT"
 	}
 
 

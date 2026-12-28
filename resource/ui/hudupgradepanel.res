@@ -383,9 +383,9 @@
 		}
 		"UpgradeItemsDescriptionLabel"
 		{
-			"ControlName"							"CExLabel"
+			"ControlName"							"CAutoFittingLabel"
 			"FieldName"								"UpgradeItemsDescriptionLabel"
-			"Font"									"HudFontSmallest"
+			"Font"									"m0refont8"
 			"LabelText"								"%upgrade_description%"
 			"TextAlignment"							"center"
 			"Wrap"									"1"
@@ -399,6 +399,14 @@
 			"Enabled"								"1"
 			"AllCaps"								"1"
 			"FGColor"								"White"
+
+			"fonts"
+			{
+				"0"									"m0refont9"
+				"1"									"m0refont8"
+				"2"									"HudFontVerySmallBold"
+				"3"									"FontStorePriceSmall"
+			}
 		}
 		"UpgradeItemsBG"
 		{

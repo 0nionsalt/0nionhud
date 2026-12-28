@@ -111,7 +111,7 @@
 
 		"LabelText"									""
 		"TextAlignment"								"west"
-		"Font"										"HudFontSmallest"
+		"Font"										"m0refont9"
 	}
 	"BuySellBG"
 	{

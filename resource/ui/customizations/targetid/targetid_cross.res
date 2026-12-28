@@ -5,8 +5,4 @@
 		"XPos"										"6"
 		"Wide"										"35"
 	}
-	"KillStreakAnchor"
-	{
-		"XPos"										"92"
-	}
 }

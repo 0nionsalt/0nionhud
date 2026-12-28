@@ -4,7 +4,10 @@
 event HudMedicChargedNumber
 {
 	// SMALL UBER LABEL -----------------------------------------------------------------------------------------------------
-	Animate ChargeLabel								FGColor		"Ubercharge_Full"					Linear	0.0		0.0
+	Animate ChargeLabel								FGColor		"Ubercharge_Full"					Linear	0.00	0.08
+	Animate ChargeLabel								FGColor		"40 235 255 255"					Linear	0.25	0.08
+	Animate ChargeLabel								FGColor		"100 255 100 255"					Linear	0.50	0.08
+	Animate ChargeLabel								FGColor		"255 230 60 255"					Linear	0.75	0.08
 
 	// BIG UBER LABEL -------------------------------------------------------------------------------------------------------
 	Animate ChargeLabelBig							FGColor		"Ubercharge_Full"					Linear	0.0		0.0
@@ -14,7 +17,7 @@ event HudMedicChargedNumber
 	// UBER METER -----------------------------------------------------------------------------------------------------------
 	Animate ChargeMeter								FGColor		"Ubercharge_Full"					Linear	0.0		0.0
 
-	RunEvent HudMedicChargedLoop					0.6
+	RunEvent HudMedicChargedLoop					1.0
 }
 //===========================================================================================================================
 // FULL UBER ANIMATION STOP

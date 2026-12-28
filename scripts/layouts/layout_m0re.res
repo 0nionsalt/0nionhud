@@ -98,8 +98,8 @@
 	}
 	"CMainTargetID"
 	{
-		"YPos"										"c14"
-		"YPos_Minmode"								"c-43"
+		"YPos"										"c8"
+		"YPos_Minmode"								"c-57"
 		"Tall"										"55"
 		"Tall_Minmode"								"55"
 	}
@@ -112,7 +112,7 @@
 	}
 	"CSecondaryTargetID"
 	{
-		"YPos"										"c40"
+		"YPos"										"c34"
 		"YPos_Minmode"								"c73"
 		"Tall"										"55"
 		"Tall_Minmode"								"55"
