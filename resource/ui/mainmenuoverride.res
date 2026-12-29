@@ -551,7 +551,7 @@
 			"ProportionalToParent"					"1"
 			"Use_Proportional_Insets"				"1"
 			"TextInsetX"							"0"
-			"Font"									"HudFontSmallishBold"
+			"Font"									"HUDOptions11"
 			"AllCaps"								"1"
 			"TextAlignment"							"west"
 			"Sound_Depressed"						"UI/buttonclick.wav"

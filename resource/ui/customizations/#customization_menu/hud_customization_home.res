@@ -35,7 +35,7 @@
 					"Use_Proportional_Insets"			"1"
 					"AllCaps"							"1"
 					"LabelText"							"Welcome to 0nionhud"
-					"Font"								"m0refont16"
+					"Font"								"HUDOptions16"
 					"TextAlignment"						"west"
 					"FGColor"							"Gray"
 				}
@@ -54,7 +54,7 @@
 					"Use_Proportional_Insets"			"1"
 					"AllCaps"							"1"
 					"LabelText"							"Select a category to customise your HUD."
-					"Font"								"m0refont10"
+					"Font"								"HUDOptions10"
 					"TextAlignment"						"west"
 					"FGColor"							"Gray"
 				}
@@ -107,7 +107,7 @@
 					"AllCaps"							"1"
 					"Wrap"								"1"
 					"LabelText"							"The reload icon means you need to restart TF2."
-					"Font"								"m0refont10"
+					"Font"								"HUDOptions10"
 					"TextAlignment"						"west"
 					"FGColor"							"Gray"
 				}
@@ -160,7 +160,7 @@
 					"AllCaps"							"1"
 					"Wrap"								"1"
 					"LabelText"							"Click HUD Wiki above to learn more about each customisation."
-					"Font"								"m0refont10"
+					"Font"								"HUDOptions10"
 					"TextAlignment"						"west"
 					"FGColor"							"Gray"
 				}
@@ -213,7 +213,7 @@
 					"AllCaps"							"1"
 					"Wrap"								"1"
 					"LabelText"							"Report bugs or suggest changes on GitHub."
-					"Font"								"m0refont10"
+					"Font"								"HUDOptions10"
 					"TextAlignment"						"west"
 					"FGColor"							"Gray"
 				}
@@ -247,7 +247,7 @@
 					"ProportionalToParent"				"1"
 					"AllCaps"							"1"
 					"LabelText"							"Check out 0nionhud on:"
-					"Font"								"m0refont9"
+					"Font"								"HUDOptions9"
 					"TextAlignment"						"west"
 					"FGColor"							"Gray"
 				}

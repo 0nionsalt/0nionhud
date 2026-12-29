@@ -2,12 +2,77 @@
 {
 	"Fonts"
 	{
+		// Keep menu text independent of the selected gameplay font.
+		"HUDOptions8"
+		{
+			"1"
+			{
+				"name"			"tf2_build"
+				"Tall"			"8"
+				"antialias"		"1"
+			}
+		}
+		"HUDOptions9"
+		{
+			"1"
+			{
+				"name"			"tf2_build"
+				"Tall"			"9"
+				"antialias"		"1"
+			}
+		}
+		"HUDOptions10"
+		{
+			"1"
+			{
+				"name"			"tf2_build"
+				"Tall"			"10"
+				"antialias"		"1"
+			}
+		}
+		"HUDOptions11"
+		{
+			"1"
+			{
+				"name"			"tf2_build"
+				"Tall"			"11"
+				"antialias"		"1"
+			}
+		}
+		"HUDOptions14"
+		{
+			"1"
+			{
+				"name"			"tf2_build"
+				"Tall"			"14"
+				"antialias"		"1"
+			}
+		}
+		"HUDOptions16"
+		{
+			"1"
+			{
+				"name"			"tf2_build"
+				"Tall"			"16"
+				"antialias"		"1"
+			}
+		}
+		"HUDOptions24"
+		{
+			"1"
+			{
+				"name"			"tf2_build"
+				"Tall"			"24"
+				"antialias"		"1"
+			}
+		}
+
 		"Showcase_User_Font"
 		{
 			"1"
 			{
 				"name"										"surface_medium"
-				"Tall"										"24"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -16,7 +81,7 @@
 			"1"
 			{
 				"name"										"alternate_gothic_ef"
-				"Tall"										"30"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -25,7 +90,7 @@
 			"1"
 			{
 				"name"										"Archive"
-				"Tall"										"23"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -34,7 +99,7 @@
 			"1"
 			{
 				"name"										"avenir_black"
-				"Tall"										"23"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -52,7 +117,7 @@
 			"1"
 			{
 				"name"										"catamaran_semibold"
-				"Tall"										"36"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -61,7 +126,7 @@
 			"1"
 			{
 				"name"										"cerbetica_bold"
-				"Tall"										"27"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -70,7 +135,7 @@
 			"1"
 			{
 				"name"										"code_pro_lc"
-				"Tall"										"24"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -79,7 +144,7 @@
 			"1"
 			{
 				"name"										"days"
-				"Tall"										"20"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -88,7 +153,7 @@
 			"1"
 			{
 				"name"										"futura_std_heavy"
-				"Tall"										"25"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -97,7 +162,7 @@
 			"1"
 			{
 				"name"										"handel_gothic_bt"
-				"Tall"										"20"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -106,7 +171,7 @@
 			"1"
 			{
 				"name"										"harabara_bold"
-				"Tall"										"24"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -124,7 +189,7 @@
 			"1"
 			{
 				"name"										"lato_bold"
-				"Tall"										"24"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -133,7 +198,7 @@
 			"1"
 			{
 				"name"										"mavenpro_black"
-				"Tall"										"22"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -142,7 +207,7 @@
 			"1"
 			{
 				"name"										"neutra_text_bold"
-				"Tall"										"27"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -151,7 +216,7 @@
 			"1"
 			{
 				"name"										"nexa_bold"
-				"Tall"										"23"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -160,7 +225,7 @@
 			"1"
 			{
 				"name"										"noto_sans_bold"
-				"Tall"										"28"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -169,7 +234,7 @@
 			"1"
 			{
 				"name"										"tt_octosquares_trl_bld"
-				"Tall"										"22"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -178,7 +243,7 @@
 			"1"
 			{
 				"name"										"product_sans"
-				"Tall"										"26"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -187,7 +252,7 @@
 			"1"
 			{
 				"name"										"product_sans_bold"
-				"Tall"										"26"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -196,7 +261,7 @@
 			"1"
 			{
 				"name"										"raleway_bold"
-				"Tall"										"28"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -205,7 +270,7 @@
 			"1"
 			{
 				"name"										"renogare_soft_regular"
-				"Tall"										"24"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -214,7 +279,7 @@
 			"1"
 			{
 				"name"										"roboto_bold"
-				"Tall"										"25"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -223,7 +288,7 @@
 			"1"
 			{
 				"name"										"rubik_semibold"
-				"Tall"										"23"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -232,7 +297,7 @@
 			"1"
 			{
 				"name"										"sansation_bold"
-				"Tall"										"22"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -241,7 +306,7 @@
 			"1"
 			{
 				"name"										"slate_pro_bold_condensed"
-				"Tall"										"25"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -250,7 +315,7 @@
 			"1"
 			{
 				"name"										"solomon_heavy"
-				"Tall"										"22"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -259,7 +324,7 @@
 			"1"
 			{
 				"name"										"surface_medium"
-				"Tall"										"24"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -268,7 +333,7 @@
 			"1"
 			{
 				"name"										"surface_semibold"
-				"Tall"										"22"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -277,7 +342,7 @@
 			"1"
 			{
 				"name"										"surface_bold"
-				"Tall"										"24"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -286,7 +351,7 @@
 			"1"
 			{
 				"name"										"surface_sharpened_medium"
-				"Tall"										"24"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -295,7 +360,7 @@
 			"1"
 			{
 				"name"										"tf2_secondary"
-				"Tall"										"28"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -304,7 +369,7 @@
 			"1"
 			{
 				"name"										"tf2_build"
-				"Tall"										"22"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -313,7 +378,7 @@
 			"1"
 			{
 				"name"										"ubuntu_bold"
-				"Tall"										"25"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -322,7 +387,7 @@
 			"1"
 			{
 				"name"										"vcr_osd_mono"
-				"Tall"										"20"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}
@@ -331,7 +396,7 @@
 			"1"
 			{
 				"name"										"verlag_black"
-				"Tall"										"27"
+				"Tall"										"19"
 				"antialias"									"1"
 			}
 		}

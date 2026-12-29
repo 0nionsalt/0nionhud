@@ -31,7 +31,7 @@
 				"Enabled"								"1"
 				"ProportionalToParent"					"1"
 				"LabelText"								"WARNING!"
-				"Font"									"HudFontGiantBold"
+				"Font"									"HUDOptions24"
 				"TextAlignment"							"center"
 				"FGColor"								"Red"
 			}
@@ -49,7 +49,7 @@
 				"ProportionalToParent"					"1"
 				"AllCaps"								"1"
 				"LabelText"								"To enable the customization panel please rename the HUD folder to:"
-				"Font"									"HudFontSmallishBold"
+				"Font"									"HUDOptions10"
 				"TextAlignment"							"center"
 				"FGColor"								"Gray"
 			}
@@ -66,7 +66,7 @@
 				"Enabled"								"1"
 				"ProportionalToParent"					"1"
 				"LabelText"								"0nionhud"
-				"Font"									"HudFontGiantBold"
+				"Font"									"HUDOptions24"
 				"TextAlignment"							"center"
 				"FGColor"								"White"
 			}
@@ -85,8 +85,8 @@
 				"AllCaps"								"1"
 				"Wrap"									"1"
 				"CenterWrap"							"1"
-				"LabelText"								"This will ensure the HUD functionality across platforms! Once the folder it's renamed simply restart TF2 to apply the changes and start customizing 0nionhud!"
-				"Font"									"HudFontSmallishBold"
+				"LabelText"								"Restart TF2 after renaming the folder to enable HUD customisation."
+				"Font"									"HUDOptions11"
 				"TextAlignment"							"center"
 				"FGColor"								"Gray"
 			}

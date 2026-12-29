@@ -67,7 +67,7 @@
 					"Enabled"							"1"
 					"ProportionalToParent"				"1"
 					"LabelText"							"HUD COLORS"
-					"Font"								"HudFontMediumbold"
+					"Font"								"HUDOptions14"
 					"TextAlignment"						"west"
 					"FGColor"							"Gray"
 				}
@@ -114,7 +114,7 @@
 						"ProportionalToParent"			"1"
 						"AllCaps"						"1"
 						"LabelText"						"Select a Theme"
-						"Font"							"HudFontSmallBold"
+						"Font"							"HUDOptions11"
 						"TextAlignment"					"west"
 						"FGColor"						"Gray"
 					}
@@ -825,7 +825,7 @@
 						"ProportionalToParent"			"1"
 						"AllCaps"						"1"
 						"LabelText"						"Pick a color for each element"
-						"Font"							"HudFontSmallBold"
+						"Font"							"HUDOptions11"
 						"TextAlignment"					"west"
 						"FGColor"						"Gray"
 					}
@@ -915,7 +915,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"Health Numbers"
-							"Font"						"HudFontSmallest"
+							"Font"						"HUDOptions9"
 							"TextAlignment"				"west"
 							"FGColor"					"Gray"
 						}
@@ -1608,7 +1608,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"Health Buff"
-							"Font"						"HudFontSmallest"
+							"Font"						"HUDOptions9"
 							"TextAlignment"				"west"
 							"FGColor"					"Gray"
 						}
@@ -2301,7 +2301,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"Health Hurt"
-							"Font"						"HudFontSmallest"
+							"Font"						"HUDOptions9"
 							"TextAlignment"				"west"
 							"FGColor"					"Gray"
 						}
@@ -2994,7 +2994,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"Ammo In Clip"
-							"Font"						"HudFontSmallest"
+							"Font"						"HUDOptions9"
 							"TextAlignment"				"west"
 							"FGColor"					"Gray"
 						}
@@ -3687,7 +3687,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"Ammo In Reserve"
-							"Font"						"HudFontSmallest"
+							"Font"						"HUDOptions9"
 							"TextAlignment"				"west"
 							"FGColor"					"Gray"
 						}
@@ -4380,7 +4380,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"Ammo Low"
-							"Font"						"HudFontSmallest"
+							"Font"						"HUDOptions9"
 							"TextAlignment"				"west"
 							"FGColor"					"Gray"
 						}
@@ -5073,7 +5073,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"Ubercharge"
-							"Font"						"HudFontSmallest"
+							"Font"						"HUDOptions9"
 							"TextAlignment"				"west"
 							"FGColor"					"Gray"
 						}
@@ -5766,7 +5766,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"Ubercharge Full"
-							"Font"						"m0refont10"
+							"Font"						"HUDOptions10"
 							"TextAlignment"				"west"
 							"FGColor"					"Gray"
 						}
@@ -6459,7 +6459,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"Shadows"
-							"Font"						"HudFontSmallest"
+							"Font"						"HUDOptions9"
 							"TextAlignment"				"west"
 							"FGColor"					"Gray"
 						}
@@ -7152,7 +7152,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"Damage"
-							"Font"						"HudFontSmallest"
+							"Font"						"HUDOptions9"
 							"TextAlignment"				"west"
 							"FGColor"					"Gray"
 						}
@@ -7845,7 +7845,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"Last Damage Done"
-							"Font"						"m0refont9"
+							"Font"						"HUDOptions9"
 							"TextAlignment"				"west"
 							"FGColor"					"Gray"
 						}
@@ -8538,7 +8538,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"HUD Crosshairs"
-							"Font"						"HudFontSmallest"
+							"Font"						"HUDOptions9"
 							"TextAlignment"				"west"
 							"FGColor"					"Gray"
 						}
@@ -9230,8 +9230,8 @@
 							"ProportionalToParent"		"1"
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
-							"LabelText"					"HUD Crosshairs Flash"
-							"Font"						"m0refont8"
+							"LabelText"					"Crosshair Flash"
+							"Font"						"HUDOptions9"
 							"TextAlignment"				"west"
 							"FGColor"					"Gray"
 						}
@@ -9924,7 +9924,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"Hitmarkers"
-							"Font"						"HudFontSmallest"
+							"Font"						"HUDOptions9"
 							"TextAlignment"				"west"
 							"FGColor"					"Gray"
 						}
@@ -10596,7 +10596,7 @@
 						"ProportionalToParent"			"1"
 						"AllCaps"						"1"
 						"LabelText"						"Coloring Styles"
-						"Font"							"HudFontSmallBold"
+						"Font"							"HUDOptions11"
 						"TextAlignment"					"west"
 						"FGColor"						"Gray"
 					}
@@ -10663,7 +10663,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"Apply To Shadows"
-							"Font"						"m0refont9"
+							"Font"						"HUDOptions8"
 							"TextAlignment"				"center"
 							"FGColor"					"Gray"
 							"PaintBackground"			"1"
@@ -10746,7 +10746,7 @@
 							"Use_Proportional_Insets"	"1"
 							"AllCaps"					"1"
 							"LabelText"					"Apply To Numbers"
-							"Font"						"m0refont9"
+							"Font"						"HUDOptions9"
 							"TextAlignment"				"center"
 							"FGColor"					"Gray"
 							"PaintBackground"			"1"
@@ -10812,7 +10812,7 @@
 					"Enabled"							"1"
 					"ProportionalToParent"				"1"
 					"LabelText"							"MENU COLORS"
-					"Font"								"HudFontMediumbold"
+					"Font"								"HUDOptions14"
 					"TextAlignment"						"west"
 					"FGColor"							"Gray"
 				}
@@ -10859,7 +10859,7 @@
 						"ProportionalToParent"			"1"
 						"AllCaps"						"1"
 						"LabelText"						"Main Menu Background Style"
-						"Font"							"HudFontSmallBold"
+						"Font"							"HUDOptions11"
 						"TextAlignment"					"west"
 						"FGColor"						"Gray"
 					}
@@ -10950,7 +10950,7 @@
 							"MouseInputEnabled"			"0"
 							"ProportionalToParent"		"1"
 							"AllCaps"					"1"
-							"Font"						"FontStorePrice"
+							"Font"						"HUDOptions9"
 							"LabelText"					"Default Background"
 							"TextAlignment"				"center"
 							"FGColor"					"Gray"
@@ -11032,7 +11032,7 @@
 							"MouseInputEnabled"			"0"
 							"ProportionalToParent"		"1"
 							"AllCaps"					"1"
-							"Font"						"FontStorePrice"
+							"Font"						"HUDOptions9"
 							"LabelText"					"Solid Background"
 							"TextAlignment"				"center"
 							"FGColor"					"Gray"
@@ -11094,7 +11094,7 @@
 						"ProportionalToParent"			"1"
 						"AllCaps"						"1"
 						"LabelText"						"Menus Theme"
-						"Font"							"HudFontSmallBold"
+						"Font"							"HUDOptions11"
 						"TextAlignment"					"west"
 						"FGColor"						"Gray"
 					}
@@ -11807,7 +11807,7 @@
 						"ProportionalToParent"			"1"
 						"AllCaps"						"1"
 						"LabelText"						"Menus Accent Color"
-						"Font"							"HudFontSmallBold"
+						"Font"							"HUDOptions11"
 						"TextAlignment"					"west"
 						"FGColor"						"Gray"
 					}

@@ -2,7 +2,7 @@
 {
 	"CustomCrosshair"
 	{
-		"Visible"	"0"																																																																			"ControlName" "CExLabel" "FieldName" "CustomCrosshair" "Enabled" "1" "ZPos" "0" "Wide" "f0" "Tall" "f0" "TextAlignment" "center"
+		"Visible"	"1"																																																																			"ControlName" "CExLabel" "FieldName" "CustomCrosshair" "Enabled" "1" "ZPos" "0" "Wide" "f0" "Tall" "f0" "TextAlignment" "center"
 
 		"LabelText"	"I"
 
