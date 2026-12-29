@@ -205,7 +205,7 @@
 		"XPos"										"-3"	// No clue why this is offset tbh
 		"YPos"										"0"
 		"ZPos"										"0"
-		"Wide"										"200"
+		"Wide"										"260"
 		"Tall"										"17"
 		"Visible"									"1"
 		"ProportionalToParent"						"1"
