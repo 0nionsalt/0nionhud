@@ -110,29 +110,14 @@
 		"Tall"										"55"
 		"Tall_Minmode"								"55"
 	}
-	// TF2 adds (screen width - target width) / 2 to the secondary ID.
-	// Pin a screen-wide panel by its centre to cancel only the screen term.
+	// TF2 centres the secondary ID dynamically. Offset it by 133 HUD units
+	// minus half the screen width, using a single screen-wide sibling.
 	"HealingTargetAnchor"
 	{
 		"ControlName"								"Panel"
 		"FieldName"									"HealingTargetAnchor"
-		"XPos"										"133"
+		"XPos"										"cs-1+133"
 		"YPos"										"r65"
-		"Wide"										"1"
-		"Tall"										"1"
-		"Visible"									"0"
-		"Enabled"									"1"
-		"Alpha"										"0"
-	}
-	"HealingTargetOffset"
-	{
-		"ControlName"								"Panel"
-		"FieldName"									"HealingTargetOffset"
-		"Pin_To_Sibling"							"HealingTargetAnchor"
-		"Pin_Corner_To_Sibling"						"PIN_CENTER_TOP"
-		"Pin_To_Sibling_Corner"						"PIN_TOPLEFT"
-		"XPos"										"0"
-		"YPos"										"0"
 		"Wide"										"f0"
 		"Tall"										"1"
 		"Visible"									"0"
@@ -141,7 +126,7 @@
 	}
 	"CSecondaryTargetID"
 	{
-		"Pin_To_Sibling"							"HealingTargetOffset"
+		"Pin_To_Sibling"							"HealingTargetAnchor"
 		"Pin_Corner_To_Sibling"						"PIN_TOPLEFT"
 		"Pin_To_Sibling_Corner"						"PIN_TOPLEFT"
 		"XPos"										"0"
