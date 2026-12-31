@@ -98,8 +98,8 @@
 	}
 	"CMainTargetID"
 	{
-		"YPos"										"c8"
-		"YPos_Minmode"								"c-57"
+		"YPos"										"c34"
+		"YPos_Minmode"								"c73"
 		"Tall"										"55"
 		"Tall_Minmode"								"55"
 	}
@@ -110,10 +110,27 @@
 		"Tall"										"55"
 		"Tall_Minmode"								"55"
 	}
+	// Centre the healing target beside the class model as its name changes width.
+	"HealingTargetAnchor"
+	{
+		"ControlName"								"Panel"
+		"FieldName"									"HealingTargetAnchor"
+		"XPos"										"139"
+		"YPos"										"r55"
+		"Wide"										"2"
+		"Tall"										"1"
+		"Visible"									"0"
+		"Enabled"									"1"
+		"Alpha"										"0"
+	}
 	"CSecondaryTargetID"
 	{
-		"YPos"										"c34"
-		"YPos_Minmode"								"c73"
+		"Pin_To_Sibling"							"HealingTargetAnchor"
+		"Pin_Corner_To_Sibling"						"PIN_CENTER_TOP"
+		"Pin_To_Sibling_Corner"						"PIN_CENTER_TOP"
+		"XPos"										"0"
+		"YPos"										"0"
+		"YPos_Minmode"								"0"
 		"Tall"										"55"
 		"Tall_Minmode"								"55"
 	}

@@ -77,12 +77,26 @@
 		"TextAlignment"								"west"
 		"DisabledFGColor2_Override"					"White"
 	}
+	// Keep the second line centred as TF2 resizes the ID to fit the name.
+	// The background can be moved offscreen by the transparent ID option.
+	"TargetDataAnchor"
+	{
+		"ControlName"								"EditablePanel"
+		"FieldName"									"TargetDataAnchor"
+		"XPos"										"0"
+		"YPos"										"39"
+		"Wide"										"f0"
+		"Tall"										"1"
+		"ProportionalToParent"						"1"
+		"PaintBackground"							"0"
+		"MouseInputEnabled"							"0"
+	}
 	"TargetDataLabel"
 	{
 		"ControlName"								"CExLabel"
 		"FieldName"									"TargetDataLabel"
 		"XPos"										"0"
-		"YPos"										"34"
+		"YPos"										"0"
 		"ZPos"										"1"
 		"Wide"										"280"
 		"Tall"										"12"
@@ -93,8 +107,31 @@
 		"Font"										"TargetID"
 		"Font_Minmode"								"TargetID_Minmode"
 		"LabelText"									"%targetdata%"
-		"TextAlignment"								"west"
+		"TextAlignment"								"center"
 		"DisabledFGColor2_Override"					"White"
+		"Pin_To_Sibling"							"TargetDataAnchor"
+		"Pin_Corner_To_Sibling"						"PIN_CENTER_TOP"
+		"Pin_To_Sibling_Corner"						"PIN_CENTER_TOP"
+	}
+	"AvatarImage"
+	{
+		"ControlName"								"CAvatarImagePanel"
+		"FieldName"									"AvatarImage"
+		"XPos"										"-3"
+		"YPos"										"0"
+		"ZPos"										"2"
+		"Wide"										"11"
+		"Tall"										"11"
+		"Wide_Minmode"								"9"
+		"Tall_Minmode"								"9"
+		"ProportionalToParent"						"1"
+		"ScaleImage"								"1"
+		"ShouldDrawFriendIcon"						"0"
+		"Visible"									"1"
+
+		"Pin_To_Sibling"							"TargetNameLabel"
+		"Pin_Corner_To_Sibling"						"PIN_CENTER_RIGHT"
+		"Pin_To_Sibling_Corner"						"PIN_CENTER_LEFT"
 	}
 	"SpectatorGUIHealth"
 	{
@@ -117,11 +154,12 @@
 		"HealthDeathWarningColor"					"HUDDeathWarning"
 		"TextColor"									"HudOffWhite"
 	}
+	// The count is centred in a wide label. Keep the icon just left of its centre.
 	"KillStreakIcon"
 	{
 		"ControlName"								"ImagePanel"
 		"FieldName"									"KillStreakIcon"
-		"XPos"										"-2"
+		"XPos"										"-15"
 		"YPos"										"0"
 		"ZPos"										"12"
 		"Wide"										"11"
@@ -132,8 +170,8 @@
 		"ScaleImage"								"1"
 
 		"Pin_To_Sibling" 							"TargetDataLabel"
-		"Pin_Corner_To_Sibling"						"PIN_CENTER_RIGHT"
-		"Pin_To_Sibling_Corner"						"PIN_CENTER_LEFT"
+		"Pin_Corner_To_Sibling"						"PIN_CENTER_TOP"
+		"Pin_To_Sibling_Corner"						"PIN_CENTER_TOP"
 	}
 
 
