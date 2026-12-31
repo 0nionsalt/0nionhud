@@ -1256,17 +1256,17 @@
 		{
 			"file"			"vgui/logos/killstreaks/streak_white"
 			"negfile"		"vgui/logos/killstreaks/streak_black"
-			"x"				"0"
+			"x"				"-4"
 			"y"				"0"
-			"width"			"64"
+			"width"			"72"
 			"height"		"64"
 		}
 		"leaderboard_streak_dneg"
 		{
 			"file"			"vgui/logos/killstreaks/streak_black"
-			"x"				"0"
+			"x"				"-4"
 			"y"				"0"
-			"width"			"64"
+			"width"			"72"
 			"height"		"64"
 		}
 		"ico_notify_golden_wrench"
