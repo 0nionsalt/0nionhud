@@ -42,6 +42,25 @@
 		"draw_corner_width"							"0"
 		"draw_corner_height"						"0"
 	}
+	// Only the secondary ID is taller than 55. Main and spectator IDs
+	// give this label zero height.
+	"HealingHeading"
+	{
+		"ControlName"								"CExLabel"
+		"FieldName"									"HealingHeading"
+		"XPos"										"0"
+		"YPos"										"3"
+		"ZPos"										"2"
+		"Wide"										"f0"
+		"Tall"										"f55"
+		"ProportionalToParent"						"1"
+		"Visible"									"1"
+		"Enabled"									"1"
+		"Font"										"m0refont10Shadow"
+		"LabelText"									"HEALING"
+		"TextAlignment"								"center"
+		"FGColor"									"White"
+	}
 	"TargetBGshade"
 	{
 		"ControlName"								"ImagePanel"
@@ -84,7 +103,7 @@
 		"ControlName"								"EditablePanel"
 		"FieldName"									"TargetDataAnchor"
 		"XPos"										"0"
-		"YPos"										"39"
+		"YPos"										"c12"
 		"Wide"										"f0"
 		"Tall"										"1"
 		"ProportionalToParent"						"1"

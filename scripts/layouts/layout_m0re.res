@@ -110,14 +110,30 @@
 		"Tall"										"55"
 		"Tall_Minmode"								"55"
 	}
-	// Centre the healing target beside the class model as its name changes width.
+	// TF2 adds (screen width - target width) / 2 to the secondary ID.
+	// Pin a screen-wide panel by its centre to cancel only the screen term.
 	"HealingTargetAnchor"
 	{
 		"ControlName"								"Panel"
 		"FieldName"									"HealingTargetAnchor"
-		"XPos"										"139"
-		"YPos"										"r55"
-		"Wide"										"2"
+		"XPos"										"133"
+		"YPos"										"r65"
+		"Wide"										"1"
+		"Tall"										"1"
+		"Visible"									"0"
+		"Enabled"									"1"
+		"Alpha"										"0"
+	}
+	"HealingTargetOffset"
+	{
+		"ControlName"								"Panel"
+		"FieldName"									"HealingTargetOffset"
+		"Pin_To_Sibling"							"HealingTargetAnchor"
+		"Pin_Corner_To_Sibling"						"PIN_CENTER_TOP"
+		"Pin_To_Sibling_Corner"						"PIN_TOPLEFT"
+		"XPos"										"0"
+		"YPos"										"0"
+		"Wide"										"f0"
 		"Tall"										"1"
 		"Visible"									"0"
 		"Enabled"									"1"
@@ -125,14 +141,15 @@
 	}
 	"CSecondaryTargetID"
 	{
-		"Pin_To_Sibling"							"HealingTargetAnchor"
-		"Pin_Corner_To_Sibling"						"PIN_CENTER_TOP"
-		"Pin_To_Sibling_Corner"						"PIN_CENTER_TOP"
+		"Pin_To_Sibling"							"HealingTargetOffset"
+		"Pin_Corner_To_Sibling"						"PIN_TOPLEFT"
+		"Pin_To_Sibling_Corner"						"PIN_TOPLEFT"
 		"XPos"										"0"
 		"YPos"										"0"
 		"YPos_Minmode"								"0"
-		"Tall"										"55"
-		"Tall_Minmode"								"55"
+		// Extra height exposes HealingHeading in the shared target ID resource.
+		"Tall"										"79"
+		"Tall_Minmode"								"79"
 	}
 	"BuildingAnchor"
 	{
