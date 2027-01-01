@@ -112,6 +112,23 @@
 		"Enabled"									"0"
 	}
 
+	"MenuColumnBackground"
+	{
+		"ControlName"								"EditablePanel"
+		"FieldName"									"MenuColumnBackground"
+		"XPos"										"c-260"
+		"YPos"										"0"
+		"ZPos"										"0"
+		"Wide"										"176"
+		"Tall"										"f0"
+		"Visible"									"1"
+		"MouseInputEnabled"							"0"
+		"KeyboardInputEnabled"						"0"
+		"PaintBackground"							"1"
+		"PaintBackgroundType"						"0"
+		"BGColor_Override"							"TransparentLightestBlack"
+	}
+
 	//==================================================================================================================================================
 	// RANK & BADGE
 	//==================================================================================================================================================
@@ -1126,11 +1143,11 @@
 	{
 		"ControlName"								"EditablePanel"
 		"FieldName"									"MOTD_Panel"
-		"XPos"										"0"
+		"XPos"										"rs1"
 		"YPos"										"66"
 		"ZPos"										"100"
 		"Wide"										"163"
-		"Tall"										"414"
+		"Tall"										"370"
 		"Visible"								"0"
 
 		"CloseButton"
@@ -1208,7 +1225,7 @@
 				"YPos"								"16"
 				"ZPos"								"500"
 				"Wide"								"f0"
-				"Tall"								"f0"
+				"Tall"								"f16"
 				"Visible"							"1"
 				"ProportionalToParent"				"1"
 

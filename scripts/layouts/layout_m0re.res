@@ -110,29 +110,29 @@
 		"Tall"										"55"
 		"Tall_Minmode"								"55"
 	}
-	// TF2 centres the secondary ID dynamically. Offset it by 133 HUD units
-	// minus half the screen width, using a single screen-wide sibling.
+	// Calibrated for 16:9. The 139 anchor put a short name at x=1165
+	// at 1080p. Shift left by 384 HUD units (864 pixels at 1080p).
 	"HealingTargetAnchor"
 	{
 		"ControlName"								"Panel"
 		"FieldName"									"HealingTargetAnchor"
-		"XPos"										"cs-1+133"
+		"XPos"										"-245"
 		"YPos"										"r65"
-		"Wide"										"f0"
+		"Wide"										"2"
 		"Tall"										"1"
 		"Visible"									"0"
 		"Enabled"									"1"
 		"Alpha"										"0"
 	}
+	// Inherit c-126 from layout_default for the initial 252-wide panel.
+	// Keep the extra height for the HEALING heading.
 	"CSecondaryTargetID"
 	{
 		"Pin_To_Sibling"							"HealingTargetAnchor"
-		"Pin_Corner_To_Sibling"						"PIN_TOPLEFT"
-		"Pin_To_Sibling_Corner"						"PIN_TOPLEFT"
-		"XPos"										"0"
+		"Pin_Corner_To_Sibling"						"PIN_CENTER_TOP"
+		"Pin_To_Sibling_Corner"						"PIN_CENTER_TOP"
 		"YPos"										"0"
 		"YPos_Minmode"								"0"
-		// Extra height exposes HealingHeading in the shared target ID resource.
 		"Tall"										"79"
 		"Tall_Minmode"								"79"
 	}
