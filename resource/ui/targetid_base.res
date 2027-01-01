@@ -42,25 +42,6 @@
 		"draw_corner_width"							"0"
 		"draw_corner_height"						"0"
 	}
-	// Only the secondary ID is taller than 55. Main and spectator IDs
-	// give this label zero height.
-	"HealingHeading"
-	{
-		"ControlName"								"CExLabel"
-		"FieldName"									"HealingHeading"
-		"XPos"										"0"
-		"YPos"										"3"
-		"ZPos"										"2"
-		"Wide"										"f0"
-		"Tall"										"f55"
-		"ProportionalToParent"						"1"
-		"Visible"									"1"
-		"Enabled"									"1"
-		"Font"										"m0refont10Shadow"
-		"LabelText"									"HEALING"
-		"TextAlignment"								"center"
-		"FGColor"									"White"
-	}
 	"TargetBGshade"
 	{
 		"ControlName"								"ImagePanel"
@@ -69,7 +50,7 @@
 		"YPos"										"cs-0.5"
 		"YPos_Minmode"								"cs-0.5"
 		"ZPos"										"-1"
-		"Wide"										"252"
+		"Wide"										"f0"
 		"Tall"										"12"
 		"Tall_Minmode"								"10"
 		"Visible"									"1"
@@ -85,52 +66,38 @@
 		"YPos"										"cs-0.5"
 		"YPos_Minmode"								"cs-0.5"
 		"ZPos"										"1"
-		"Wide"										"640"
+		"Wide"										"220"
 		"Tall"										"12"
 		"Visible"									"1"
 		"Enabled"									"0"
 		"ProportionalToParent"						"1"
-		"Font"										"m0refont11Shadow"
+		"Font"										"m0refont10Shadow"
 		"Font_Minmode"								"m0refont10Shadow"
 		"LabelText"									"%targetname%"
 		"TextAlignment"								"west"
 		"DisabledFGColor2_Override"					"White"
+		"Wrap"										"0"
 	}
-	// Keep the second line centred as TF2 resizes the ID to fit the name.
-	// The background can be moved offscreen by the transparent ID option.
-	"TargetDataAnchor"
-	{
-		"ControlName"								"EditablePanel"
-		"FieldName"									"TargetDataAnchor"
-		"XPos"										"0"
-		"YPos"										"c12"
-		"Wide"										"f0"
-		"Tall"										"1"
-		"ProportionalToParent"						"1"
-		"PaintBackground"							"0"
-		"MouseInputEnabled"							"0"
-	}
+	// TF2 positions both text rows after the health and avatar controls.
 	"TargetDataLabel"
 	{
 		"ControlName"								"CExLabel"
 		"FieldName"									"TargetDataLabel"
 		"XPos"										"0"
-		"YPos"										"0"
+		"YPos"										"c9"
 		"ZPos"										"1"
 		"Wide"										"280"
-		"Tall"										"12"
-		"Tall_Minmode"								"12"
+		"Tall"										"18"
+		"Tall_Minmode"								"18"
 		"Visible"									"1"
 		"Enabled"									"0"
 		"ProportionalToParent"						"1"
 		"Font"										"TargetID"
 		"Font_Minmode"								"TargetID_Minmode"
 		"LabelText"									"%targetdata%"
-		"TextAlignment"								"center"
+		"TextAlignment"								"west"
 		"DisabledFGColor2_Override"					"White"
-		"Pin_To_Sibling"							"TargetDataAnchor"
-		"Pin_Corner_To_Sibling"						"PIN_CENTER_TOP"
-		"Pin_To_Sibling_Corner"						"PIN_CENTER_TOP"
+		"Wrap"										"0"
 	}
 	"AvatarImage"
 	{
@@ -173,12 +140,12 @@
 		"HealthDeathWarningColor"					"HUDDeathWarning"
 		"TextColor"									"HudOffWhite"
 	}
-	// The count is centred in a wide label. Keep the icon just left of its centre.
+	// Keep the icon beside the start of the count.
 	"KillStreakIcon"
 	{
 		"ControlName"								"ImagePanel"
 		"FieldName"									"KillStreakIcon"
-		"XPos"										"-15"
+		"XPos"										"-2"
 		"YPos"										"0"
 		"ZPos"										"12"
 		"Wide"										"11"
@@ -189,8 +156,8 @@
 		"ScaleImage"								"1"
 
 		"Pin_To_Sibling" 							"TargetDataLabel"
-		"Pin_Corner_To_Sibling"						"PIN_CENTER_TOP"
-		"Pin_To_Sibling_Corner"						"PIN_CENTER_TOP"
+		"Pin_Corner_To_Sibling"						"PIN_CENTER_RIGHT"
+		"Pin_To_Sibling_Corner"						"PIN_CENTER_LEFT"
 	}
 
 

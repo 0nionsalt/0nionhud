@@ -1038,7 +1038,7 @@
 	{
 		"ControlName"								"EditablePanel"
 		"FieldName"									"Notifications_ShowButtonPanel"
-		"XPos"								"r227"
+		"XPos"								"r237"
 		"YPos"								"75"
 		"ZPos"										"15"
 		"Wide"								"115"
