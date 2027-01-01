@@ -1146,9 +1146,9 @@
 		"XPos"										"rs1"
 		"YPos"										"66"
 		"ZPos"										"100"
-		"Wide"										"163"
+		"Wide"										"140"
 		"Tall"										"370"
-		"Visible"								"0"
+		"Visible"								"1"
 
 		"CloseButton"
 		{
